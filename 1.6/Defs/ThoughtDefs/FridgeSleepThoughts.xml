@@ -98,4 +98,17 @@
       </li>
     </stages>
   </ThoughtDef>
+  <ThoughtDef>
+    <defName>NSIF_SnackedInFridge</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>sneak... sneak a bite!</label>
+        <description>It wasn't... it wasn't me who ate it!!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
 </Defs>

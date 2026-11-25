@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSIF_UpdateNoticeLetterLabel>睡冰箱更新日志</NSIF_UpdateNoticeLetterLabel>
+  <NSIF_UpdateNoticeLetterText>由于有人反馈“在冰箱偷吃会触发在地上吃饭”，我自己测试中未能复现，大概率是模组环境问题。&#10;本来是不打算改的……毕竟偷吃什么的，最多算是“在床上吃饭”，不算在桌上。&#10;但是卡噗逼迫我给冰箱加上了小桌板，所以新增了一个偷吃心情~&#10;&#10;新增了偷吃心情，现在你家小冰龙偷吃成功的话，会有一个额外的增益心情。同时该心情会顶掉原版的“在地上吃饭”，算是一种修复了。</NSIF_UpdateNoticeLetterText>
+</LanguageData>

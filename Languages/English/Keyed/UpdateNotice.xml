@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NSIF_UpdateNoticeLetterLabel>Sleeping in Refrigerators update notes</NSIF_UpdateNoticeLetterLabel>
+  <NSIF_UpdateNoticeLetterText>Someone reported that sneaking a snack in the fridge can trigger “Ate without table”. I couldn’t reproduce it in my own testing, so it’s probably specific to their mod setup.&#10;I wasn’t going to change it at first… After all, sneaking a snack in there counts as eating in bed at best.&#10;But Kapu made me put a little tray table in the fridge, so now there’s a mood buff for sneaking a snack~&#10;&#10;When your little ice dragon successfully sneaks a snack, they now get a mood buff. It also clears the vanilla “Ate without table” memory, so I guess that counts as a fix.</NSIF_UpdateNoticeLetterText>
+</LanguageData>

@@ -81,6 +81,11 @@ namespace NivarianSleepInFridges
 
                 if (nutrition > 0f)
                 {
+                    if (!pawn.Dead)
+                    {
+                        FridgeMoodUtility.ApplySnackingMood(pawn);
+                    }
+
                     Messages.Message(new FridgeSnackingMessage(
                         "NSIF_SnackingMessage".Translate(foodLabel, pawn.LabelShort), pawn), false);
                 }

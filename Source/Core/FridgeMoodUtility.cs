@@ -215,6 +215,16 @@ namespace NivarianSleepInFridges
             }
         }
 
+        internal static void ApplySnackingMood(Pawn pawn)
+        {
+            MemoryThoughtHandler memories = Memories(pawn);
+            if (memories != null)
+            {
+                memories.RemoveMemoriesOfDef(ThoughtDefOf.AteWithoutTable);
+                GainOrRefreshMemory(pawn, NSIF_DefOf.NSIF_SnackedInFridge);
+            }
+        }
+
         private static void GainOrRefreshMemory(Pawn pawn, ThoughtDef thought)
         {
             MemoryThoughtHandler memories = Memories(pawn);

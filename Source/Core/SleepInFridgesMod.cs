@@ -113,7 +113,7 @@ namespace NivarianSleepInFridges
             float oldSnackingMinimumNutrition = Settings.SnackingMinimumNutrition;
             bool oldDebugLoggingValue = Settings.DebugLoggingEnabled;
             bool oldVerboseCacheLoggingValue = Settings.VerboseCacheLoggingEnabled;
-            bool oldDebugNoticeValue = Settings.DebugNoticeEnabled;
+            bool oldUpdateNoticeValue = Settings.UpdateNoticeEnabled;
             bool oldAllowSelectingFridgeNestValue = Settings.AllowSelectingFridgeNest;
             bool reset = false;
             if (settingsPage == 0)
@@ -214,9 +214,9 @@ namespace NivarianSleepInFridges
                     ref Settings.DebugLoggingEnabled,
                     "NSIF_DebugLoggingDesc".Translate());
                 listing.CheckboxLabeled(
-                    "NSIF_DebugNotice".Translate(),
-                    ref Settings.DebugNoticeEnabled,
-                    "NSIF_DebugNoticeDesc".Translate());
+                    "NSIF_UpdateNotice".Translate(),
+                    ref Settings.UpdateNoticeEnabled,
+                    "NSIF_UpdateNoticeDesc".Translate());
                 listing.CheckboxLabeled(
                     "NSIF_AllowSelectingFridgeNest".Translate(),
                     ref Settings.AllowSelectingFridgeNest,
@@ -287,7 +287,7 @@ namespace NivarianSleepInFridges
                 || !Mathf.Approximately(oldSnackingMinimumNutrition, Settings.SnackingMinimumNutrition)
                 || oldDebugLoggingValue != Settings.DebugLoggingEnabled
                 || oldVerboseCacheLoggingValue != Settings.VerboseCacheLoggingEnabled
-                || oldDebugNoticeValue != Settings.DebugNoticeEnabled
+                || oldUpdateNoticeValue != Settings.UpdateNoticeEnabled
                 || oldAllowSelectingFridgeNestValue != Settings.AllowSelectingFridgeNest;
 
             if (immediateCapacityRefresh)
@@ -393,7 +393,7 @@ namespace NivarianSleepInFridges
         public float SnackingMinimumNutrition = 0.3f;
         public bool DebugLoggingEnabled;
         public bool VerboseCacheLoggingEnabled;
-        public bool DebugNoticeEnabled = true;
+        public bool UpdateNoticeEnabled = true;
         public bool AllowSelectingFridgeNest;
 
         public void ResetToDefaults()
@@ -413,7 +413,7 @@ namespace NivarianSleepInFridges
             SnackingMinimumNutrition = 0.3f;
             DebugLoggingEnabled = false;
             VerboseCacheLoggingEnabled = false;
-            DebugNoticeEnabled = true;
+            UpdateNoticeEnabled = true;
             AllowSelectingFridgeNest = false;
         }
 
@@ -436,7 +436,7 @@ namespace NivarianSleepInFridges
             SnackingMinimumNutrition = Mathf.RoundToInt(Mathf.Clamp(SnackingMinimumNutrition, 0f, 1f) * 20f) / 20f;
             Scribe_Values.Look(ref DebugLoggingEnabled, "debugLoggingEnabled", false);
             Scribe_Values.Look(ref VerboseCacheLoggingEnabled, "verboseCacheLoggingEnabled", false);
-            Scribe_Values.Look(ref DebugNoticeEnabled, "debugNoticeEnabled", true);
+            Scribe_Values.Look(ref UpdateNoticeEnabled, "updateNoticeEnabled", true);
             Scribe_Values.Look(ref AllowSelectingFridgeNest, "allowSelectingFridgeNest", false);
             base.ExposeData();
         }

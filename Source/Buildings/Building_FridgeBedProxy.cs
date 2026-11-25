@@ -171,6 +171,7 @@ namespace NivarianSleepInFridges
         public static ThoughtDef NSIF_SpaceDoubleLarge;
         public static ThoughtDef NSIF_SleepDisturbed;
         public static ThoughtDef NSIF_CuteDragonInFridge;
+        public static ThoughtDef NSIF_SnackedInFridge;
 
         static NSIF_DefOf()
         {

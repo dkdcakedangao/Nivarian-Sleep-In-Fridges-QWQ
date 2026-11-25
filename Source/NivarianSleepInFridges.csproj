@@ -52,6 +52,7 @@
     <GameReference Include="$(RimWorldManagedDir)\UnityEngine.CoreModule.dll" />
     <GameReference Include="$(RimWorldManagedDir)\UnityEngine.IMGUIModule.dll" />
     <GameReference Include="$(RimWorldManagedDir)\UnityEngine.TextRenderingModule.dll" />
+    <GameReference Include="$(RimWorldManagedDir)\Unity.Mathematics.dll" />
     <GameReference Include="$(RimWorldManagedDir)\netstandard.dll" />
     <GameReference Include="$(HarmonyAssemblyPath)" />
     <GameReference Include="$(AlienRaceAssemblyPath)" />
